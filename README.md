@@ -378,6 +378,8 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) — Official Synder plugin. Import CSV/XLSX accounting data into QuickBooks Online or Xero via the [Synder Importer API](https://importer.synder.com). 19 MCP tools covering imports, field mapping rules, post-import rules, and entity discovery. Bundles the `gl-importer` agent skill.
 - [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
 
+- [VYG](https://github.com/voyagemobile/vyg-mcp) - Official VYG Claude Code plugin (v1.1.0) and remote OAuth 2.1 MCP server (`https://api.vyg.app/mcp`, Official MCP Registry `ai.vyg/mcp`). Bundles 4 skills (`vyg-attribution-and-website-setup`, `vyg-stack-audit`, `vyg-workflow-builder`, `vyg-migration-planner`) to wire any website pixel and REST API into VYG's customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, workflows, and trained human-agent conversations. Install: `/plugin install vyg --marketplace voyagemobile/vyg-mcp`.
+
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
 
